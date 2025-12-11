@@ -1,0 +1,183 @@
+
+
+
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF1	Gestionar Autenticación y Seguridad	Evidente
+RF2	Gestión de Servicios y Áreas Clínicas	Evidente
+RF3	Gestión de Profesionales de la Salud	Evidente
+RF4	Gestión de Pacientes	Evidente
+RF5	Gestión de Agenda	Evidente
+RF6	Gestión de Citas Médicas	Evidente
+RF7	Gestión de Receta Médica	Evidente
+RF8	Gestión de Medicamentos	Evidente
+RF9	Gestión de Farmacia	Evidente
+RF10	Gestión de Internaciones	Evidente
+RF11	Gestión de Reportes e Informes Clínicos	Evidente
+RF12	Gestionar Perfil de Usuario	Evidente
+RF13	Gestión de Configuración del Sistema	Evidente
+Desglose por función con subrequerimientos
+
+5.2.	Especificacion de Requerimientos Funcionales
+RF1  GESTIÓN DE AUTENTICACIÓN Y SEGURIDAD
+
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF1	Gestión de Autenticación y Seguridad	Evidente
+RF1.1	Iniciar Sesión	Evidente
+RF1.2	Cerrar Sesión	Evidente
+RF1.3	Recuperar Contraseña	Evidente
+RF1.4	Validar Credenciales	Oculto
+RF1.5	Controlar Acceso por Roles	Oculto
+
+RF2 GESTIÓN DE SERVICIOS Y ÁREAS CLÍNICAS
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF2	Gestión de Servicios y Áreas Clínicas	Evidente
+RF2.1	Gestionar Áreas de Servicio	Evidente
+RF2.2	Registrar Área de Servicio	Evidente
+RF2.3	Editar Área de Servicio	Evidente
+RF2.4	Eliminar Área de Servicio	Oculto
+
+RF3 GESTIÓN DE PROFESIONALES DE LA SALUD
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF3	Gestión de Profesionales de la Salud	Evidente
+RF3.1	Gestionar Profesionales de la Salud	Evidente
+RF3.2	Registrar Profesional	Evidente
+RF3.3	Editar Profesional	Evidente
+RF3.4	Eliminar Profesional	Oculto
+RF3.5	Consultar Información del Profesional	Evidente
+RF3.6	Gestionar Citas del Profesional	Evidente
+RF3.7	Gestionar Horarios de Trabajo	Evidente
+RF3.8	Gestionar Días Festivos	Evidente
+RF3.9	Registrar Día Festivo	Evidente
+RF3.10	Registrar Horario de Trabajo	Evidente
+
+RF4 GESTIÓN DE PACIENTES
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF4	Gestión de Pacientes	Evidente
+RF4.1	Gestionar Pacientes	Evidente
+RF4.2	Registrar Paciente	Evidente
+RF4.3	Editar Paciente	Evidente
+RF4.4	Ver Información del Paciente	Evidente
+RF4.5	Eliminar Paciente	Oculto
+RF4.6	Consultar Historial Clínico	Evidente
+RF4.7	Registrar Pago de Paciente	Evidente
+RF4.8	Consultar Pagos	Evidente
+RF4.9	Gestionar Documentos del Paciente	Evidente
+RF4.10	Registrar Documento	Evidente
+RF4.11	Eliminar Documento	Oculto
+RF4.12	Gestionar Casos Clínicos	Evidente
+RF4.13	Registrar Detalle Clínico	Evidente
+RF4.14	Editar Detalle Clínico	Evidente
+RF4.15	Eliminar Detalle Clínico	Oculto
+
+RF5 GESTIÓN DE AGENDA
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF5	Gestión de Agenda	Evidente
+RF5.1	Gestionar Agenda General	Evidente
+RF5.2	Gestionar Agenda por Profesional	Evidente
+RF5.3	Registrar Horario en Agenda	Evidente
+RF5.4	Modificar Horario en Agenda	Evidente
+RF5.5	Gestionar Días Festivos	Evidente
+RF5.6	Registrar Día Festivo	Evidente
+RF5.7	Editar Día Festivo	Evidente
+RF5.8	Eliminar Día Festivo	Oculto
+
+RF6 GESTIÓN DE CITAS MÉDICAS
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF6	Gestión de Citas Médicas	Evidente
+RF6.1	Gestionar Citas	Evidente
+RF6.2	Agendar Cita	Evidente
+RF6.3	Editar Cita	Evidente
+RF6.4	Cancelar Cita	Evidente
+RF6.5	Consultar Citas del Día	Evidente
+RF6.6	Consultar Calendario de Citas	Evidente
+RF6.7	Gestionar Solicitudes de Cita	Evidente
+RF6.8	Aprobar Solicitud de Cita	Evidente
+RF6.9	Rechazar Solicitud de Cita	Evidente
+RF6.10	Finalizar Solicitud de Cita	Evidente
+
+RF7 GESTIÓN DE RECETA MÉDICA
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF7	Gestión de Recetas Médicas	Evidente
+RF7.1	Gestionar Recetas Médicas	Evidente
+RF7.2	Emitir Receta Médica	Evidente
+RF7.3	Consultar Receta	Evidente
+RF7.4	Descargar Receta Médica	Evidente
+RF7.5	Imprimir Receta Médica	Evidente
+
+RF8 GESTIÓN DE MEDICAMENTOS
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF8	Gestión de Medicamentos	Evidente
+RF8.1	Gestionar Medicamentos	Evidente
+RF8.2	Registrar Medicamento	Evidente
+RF8.3	Cargar Stock de Medicamento	Evidente
+RF8.4	Editar Medicamento	Evidente
+RF8.5	Eliminar Medicamento	Oculto
+RF8.6	Gestionar Categorías de Medicamentos	Evidente
+RF8.7	Registrar Categoría	Evidente
+RF8.8	Editar Categoría	Evidente
+RF8.9	Eliminar Categoría	Oculto
+RF8.10	Consultar Alertas de Stock	Oculto
+RF8.11	Consultar Medicamentos Próximos a Vencimiento	Oculto
+
+RF9 GESTIÓN DE FARMACIA
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF9	Gestión de Farmacia	Evidente
+RF9.1	Gestionar Ventas de Farmacia	Evidente
+RF9.2	Registrar Venta	Evidente
+RF9.3	Editar Venta	Evidente
+RF9.4	Eliminar Venta	Oculto
+RF9.5	Consultar Historial de Ventas	Evidente
+RF9.6	Gestionar Gastos de Farmacia	Evidente
+RF9.7	Registrar Gasto	Evidente
+RF9.8	Editar Gasto	Evidente
+RF9.9	Eliminar Gasto	Oculto
+RF9.10	Gestionar Categorías de Gastos	Evidente
+RF9.11	Registrar Categoría	Evidente
+RF9.12	Editar Categoría	Evidente
+RF9.13	Eliminar Categoría	Oculto
+RF9.14	Generar Reportes de Farmacia	Evidente
+
+RF10 GESTIÓN DE INTERNACIONES
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF10	Gestión de Internaciones	Evidente
+RF10.1	Gestionar Camas	Evidente
+RF10.2	Registrar Cama	Evidente
+RF10.3	Editar Cama	Evidente
+RF10.4	Eliminar Cama	Oculto
+RF10.5	Gestionar Categorías de Cama	Evidente
+RF10.6	Registrar Categoría de Cama	Evidente
+RF10.7	Editar Categoría de Cama	Evidente
+RF10.8	Eliminar Categoría de Cama	Oculto
+RF10.9	Gestionar Asignaciones de Cama	Evidente
+RF10.10	Registrar Asignación	Evidente
+RF10.11	Editar Asignación	Evidente
+RF10.12	Eliminar Asignación	Oculto
+RF10.13	Consultar Camas Ocupadas	Evidente
+
+RF11 GESTIÓN DE REPORTES E INFORMES CLÍNICOS
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF11	Gestión de Reportes e Informes Clínicos	Evidente
+RF11.1	Generar Informe de Nacimiento	Evidente
+RF11.2	Generar Informe de Intervención	Evidente
+RF11.3	Generar Informe de Fallecimiento	Evidente
+RF11.4	Editar Informe Clínico	Evidente
+RF11.5	Eliminar Informe Clínico	Oculto
+RF11.6	Consultar Informes Clínicos	Evidente
+RF11.7	Descargar/Imprimir Informes	Evidente
+
+RF12 GESTIÓN DE PERFIL DE USUARIO
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF12	Gestión de Perfil de Usuario	Evidente
+RF12.1	Consultar Perfil de Usuario	Evidente
+RF12.2	Editar Información Personal	Evidente
+RF12.3	Cambiar Contraseña	Evidente
+
+RF13 GESTIÓN DE CONFIGURACIÓN DEL SISTEMA
+REFERENCIAS	FUNCIÓN	CATEGORÍA
+RF13	Gestión de Configuración del Sistema	Evidente
+RF13.1	Gestionar Información de la Clínica	Evidente
+RF13.2	Actualizar Datos Institucionales	Evidente
+RF13.3	Configurar Parámetros Generales	Evidente
+RF13.4	Registrar/Actualizar Logo del Sistema	Evidente
+RF13.5	Configurar Información para Facturación	Evidente
+

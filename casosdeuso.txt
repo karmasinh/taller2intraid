@@ -1,0 +1,205 @@
+5. Casos de Uso del Sistema
+
+5.1. Gestión de Autenticación y Seguridad
+
+• Iniciar Sesión
+• Cerrar Sesión
+• Recuperar Contraseña (si se habilita)
+• Validar Credenciales
+• Controlar Acceso por Roles
+
+Este módulo garantiza el ingreso seguro al sistema mediante autenticación, verificación de credenciales y asignación de permisos basados en roles institucionales.
+
+5.2. Gestión de Servicios y Áreas Clínicas
+
+• Gestionar Áreas de Servicio
+• Registrar Área de Servicio
+• Editar Área de Servicio
+• Eliminar Área de Servicio
+
+Este módulo organiza los servicios clínicos que la institución ofrece (psiquiatría, psicología, internación, farmacia, rehabilitación, entre otros), y permite su actualización para mantener coherencia en la estructura administrativa.
+
+5.3. Gestión de Profesionales de la Salud
+
+• Gestionar Profesionales de la Salud
+• Registrar Profesional
+• Editar Profesional
+• Eliminar Profesional
+• Consultar Información del Profesional
+• Gestionar Citas del Profesional
+• Gestionar Horarios de Trabajo
+• Gestionar Días Festivos
+• Registrar Día Festivo
+• Registrar Horario de Trabajo
+
+Este módulo administra la información de médicos, psicólogos y psiquiatras, así como su disponibilidad clínica y agenda laboral.
+
+5.4. Gestión de Pacientes
+
+• Gestionar Pacientes
+• Registrar Paciente
+• Editar Paciente
+• Ver Información del Paciente
+• Eliminar Paciente
+• Consultar Historial Clínico
+• Registrar Pago de Paciente
+• Consultar Pagos
+• Gestionar Documentos del Paciente
+• Registrar Documento
+• Eliminar Documento
+• Gestionar Casos Clínicos
+• Registrar Detalle Clínico
+• Editar Detalle Clínico
+• Eliminar Detalle Clínico
+
+Este módulo centraliza toda la información clínica y administrativa del paciente, incluyendo datos personales, clasificación SUS/Particular, historial clínico, documentos y registros de pagos.
+
+5.5. Gestión de Agenda
+
+• Gestionar Agenda General
+• Gestionar Agenda por Profesional
+• Registrar Horario en Agenda
+• Modificar Horario en Agenda
+• Gestionar Días Festivos
+• Registrar Día Festivo
+• Editar Día Festivo
+• Eliminar Día Festivo
+
+Este módulo administra la disponibilidad general de consulta de los profesionales, así como descansos, feriados y días no laborables.
+
+5.6. Gestión de Citas Médicas
+
+• Gestionar Citas
+• Agendar Cita
+• Editar Cita
+• Cancelar Cita
+• Consultar Citas del Día
+• Consultar Calendario de Citas
+• Gestionar Solicitudes de Cita
+• Aprobar Solicitud de Cita
+• Rechazar Solicitud de Cita
+• Finalizar Solicitud de Cita
+
+Este módulo automatiza la programación de citas médicas y psicológicas, así como la gestión de las solicitudes realizadas por pacientes.
+
+5.7. Gestión de Receta Médica
+
+• Gestionar Recetas Médicas
+• Emitir Receta Médica
+• Consultar Receta
+• Descargar Receta Médica
+• Imprimir Receta Médica
+
+Este módulo facilita la prescripción electrónica y garantiza la trazabilidad del tratamiento farmacológico.
+
+5.8. Gestión de Medicamentos
+
+• Gestionar Medicamentos
+• Registrar Medicamento
+• Cargar Stock de Medicamento
+• Editar Medicamento
+• Eliminar Medicamento
+• Gestionar Categorías de Medicamentos
+• Registrar Categoría
+• Editar Categoría
+• Eliminar Categoría
+• Consultar Alertas de Stock
+• Consultar Medicamentos Próximos a Vencimiento
+
+Este módulo controla el inventario de medicamentos, categorías y niveles de existencias, permitiendo alertas preventivas.
+
+5.9. Gestión de Farmacia
+
+• Gestionar Ventas de Farmacia
+• Registrar Venta
+• Editar Venta
+• Eliminar Venta
+• Consultar Historial de Ventas
+• Gestionar Gastos de Farmacia
+• Registrar Gasto
+• Editar Gasto
+• Eliminar Gasto
+• Gestionar Categorías de Gastos
+• Registrar Categoría
+• Editar Categoría
+• Eliminar Categoría
+• Generar Reportes de Farmacia
+
+Este módulo administra el movimiento económico y operativo de la farmacia, integrando inventario, gastos y ventas.
+
+5.10. Gestión de Internaciones
+
+• Gestionar Camas
+• Registrar Cama
+• Editar Cama
+• Eliminar Cama
+• Gestionar Categorías de Cama
+• Registrar Categoría de Cama
+• Editar Categoría de Cama
+• Eliminar Categoría de Cama
+• Gestionar Asignaciones de Cama
+• Registrar Asignación
+• Editar Asignación
+• Eliminar Asignación
+• Consultar Camas Ocupadas
+
+Este módulo organiza las camas, sus categorías y las asignaciones de internación de los pacientes bajo supervisión clínica.
+
+5.11. Gestión de Reportes e Informes Clínicos
+
+• Generar Informe de Nacimiento
+• Generar Informe de Intervención
+• Generar Informe de Fallecimiento
+• Editar Informe Clínico
+• Eliminar Informe Clínico
+• Consultar Informes Clínicos
+• Descargar/Imprimir Informes
+
+Este módulo gestiona la documentación clínica institucional, garantizando trazabilidad y respaldo de la información médica.
+
+5.12. Gestión de Perfil de Usuario
+
+• Consultar Perfil de Usuario
+• Editar Información Personal
+• Cambiar Contraseña
+
+Este módulo permite a cada usuario mantener actualizada su información personal y credenciales de acceso.
+
+5.13. Gestión de Configuración del Sistema
+
+• Gestionar Información de la Clínica
+• Actualizar Datos Institucionales
+• Configurar Parámetros Generales
+• Registrar/Actualizar Logo del Sistema
+• Configurar Información para Facturación
+
+Este módulo administra los parámetros globales del sistema, asegurando la correcta personalización institucional.
+
+•	Gestionar de Autenticación y Seguridad
+•	Gestión de Servicios y Áreas Clínicas
+•	Gestión de Gestión de Profesionales de la Salud
+•	Gestión de Gestión de Pacientes
+•	Gestión de Agenda 
+•	Gestión de Citas medicas 
+•	Gestión de Receta medica
+•	Gestión de Medicamentos
+•	Gestión de Farmacia
+•	Gestión de Internaciones
+•	Gestión de Reportes e Informes Clínicos
+•	Gestionar Perfil de Usuario
+•	Gestión de Configuración del Sistema
+
+
+5.2.	Lista de Actores del Sistema
+Actores Primarios
+Recepcionista
+Médico (Profesional de la salud / Psicólogo / Psiquiatra)
+Farmacéutico
+Enfermero/a
+Paciente
+Administrador
+Contador
+Actores Secundarios
+1.	Paciente (como receptor de información o registro)
+
+
